@@ -1,0 +1,12 @@
+path: /content/drive/My Drive/Colab Notebooks/animals
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: sheep
+  1: cat
+  2: horse
+  3: person
+  4: dog
+  5: cow
+ 
